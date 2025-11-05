@@ -87,4 +87,4 @@ Enable multi-document and multi-language support
 
 License
 
-This project is released under the MIT License, allowing free use for learning, research, and personal de
+This project is released under the MIT License, allowing free use for learning, research, and personal development.
