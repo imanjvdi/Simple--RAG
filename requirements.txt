@@ -1,0 +1,19 @@
+# ==== Core Libraries ====
+numpy==1.26.4
+scikit-learn==1.5.2
+pandas==2.2.2
+
+# ==== PDF & Text Processing ====
+pypdf2==3.0.1
+tqdm==4.66.4
+
+# ==== Embedding & Language Models ====
+sentence-transformers==2.7.0
+google-generativeai==0.7.2
+
+# ==== Environment & Utility ====
+python-dotenv==1.0.1
+
+# ==== Optional (for JSON, CLI, & Dev Support) ====
+typing-extensions>=4.12.0
+requests>=2.32.0

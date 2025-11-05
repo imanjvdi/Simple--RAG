@@ -1,0 +1,52 @@
+# ==== Python cache ====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==== Virtual environment ====
+.venv/
+venv/
+env/
+
+# ==== OS / Editor junk ====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# ==== IDE configs ====
+.vscode/
+.idea/
+*.iml
+
+# ==== Local storage ====
+rag_store/
+data/*.tmp
+temp/
+cache/
+
+# ==== Secret keys & configs ====
+.env
+*.env
+config.json
+secret.json
+
+# ==== Reports & exports ====
+*.pdf
+*.csv
+*.xlsx
+
+# ==== Jupyter & temporary notebooks ====
+*.ipynb_checkpoints
+*.nbconvert/
+
+# ==== Build / distribution artifacts ====
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==== Windows junk ====
+desktop.ini
